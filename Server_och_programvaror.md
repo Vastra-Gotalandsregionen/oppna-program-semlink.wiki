@@ -1,10 +1,12 @@
-#labels Phase-Deploy
 
-# Krav på server 
+
+
+
+# Krav p? server 
 
   * Windows 2008 server
 
-# Krav på installerade programvaror 
+# Krav p? installerade programvaror 
 
   * *Java SE 6* - http://java.sun.com/javase/6/
   * *Tomcat 6.0* - http://tomcat.apache.org/
