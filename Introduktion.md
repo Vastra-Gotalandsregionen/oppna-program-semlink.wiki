@@ -3,37 +3,37 @@
 
 # Introduktion 
 
-H?lsa och sjukv?rdsinstanser publicerar dagligen stora m?ngder information p? den interna s?v?l externa webben. Att f?rmedla och att skapa h?lsorelaterad information p? internet inneb?r flera sv?righeter:
+Hälsa och sjukvårdsinstanser publicerar dagligen stora mängder information på den interna såväl externa webben. Att förmedla och att skapa hälsorelaterad information på internet innebär flera svårigheter:
 
-  * Medborgare har sv?rt att hitta relevant information bland allt inneh?ll d? en vanlig f?rekomst ?r en struktur som liknar organisationen. Detta medf?r att de utan tidigare erfarenhet av den administrativa organisationen inte hittar vad de s?ker.
+  * Medborgare har svårt att hitta relevant information bland allt innehåll då en vanlig förekomst är en struktur som liknar organisationen. Detta medför att de utan tidigare erfarenhet av den administrativa organisationen inte hittar vad de söker.
 
-  * Den stora m?ngden information som publiceras, avpubliceras och flyttas dagligen g?r att refererade l?nkar snabbt blir f?rlegade och ibland ?ven brutna. Att administrera interna och externa l?nkar ?r ofta tids?dande och kostnadsineffektivt, framf?rallt d? l?nkar refererar till externa webbsidor som redakt?ren inte har n?gon kontroll ?ver.
+  * Den stora mängden information som publiceras, avpubliceras och flyttas dagligen gör att refererade länkar snabbt blir förlegade och ibland även brutna. Att administrera interna och externa länkar är ofta tidsödande och kostnadsineffektivt, framförallt då länkar refererar till externa webbsidor som redaktören inte har någon kontroll över.
 
-  * Det finns ett flertal kvalitetsproblem d? redakt?ren publicerar information om h?lsa: kvalit?n p? inneh?llsskapandet, kvalit?n p? inneh?llet och kvalit?n p? relaterad eller extra information p? sidor.
+  * Det finns ett flertal kvalitetsproblem då redaktören publicerar information om hälsa: kvalitén på innehållsskapandet, kvalitén på innehållet och kvalitén på relaterad eller extra information på sidor.
 
-  * F?r informationsproducenter existerar ?ven indexeringsfr?gor s?som att v?lja r?tt nyckelord och annan metadatabeskrivning. ?ven detta tar tid och ?r komplext f?r informationsproducenter, speciellt om de anv?nder kontrollerade vokabul?r, exempelvis MeSH och SnoMED, som kr?ver expertiskunnande.
-
-
-##Semantisk tj?nst
-Den semantiska tj?nsten f?r informationsproducenter tillhandah?ller ett automatiserat skapande av relaterade l?nkar.
-
-F?rslagen p? l?nkarna ?r integrerat i den redaktionella milj?n enligt principen "klicka och spara". Detta underl?ttar informationsproducenternas arbete med l?nkhantering, interna s?som externa, och kvalitetskontroll av l?nkar. Tj?nsten innefattar en kontrollpanel d?r man listar betrodda k?llor. I dagsl?get ?r det integrerat som ett frist?ende EpiServer plugin.
-
-En standardiserad hierarkisk struktur (taxonomi) anv?nds f?r att dels addera beskrivande data (metadata) och att relatera sidorna emellan.
+  * För informationsproducenter existerar även indexeringsfrågor såsom att välja rätt nyckelord och annan metadatabeskrivning. Även detta tar tid och är komplext för informationsproducenter, speciellt om de använder kontrollerade vokabulär, exempelvis MeSH och SnoMED, som kräver expertiskunnande.
 
 
-##F?rdelar
+##Semantisk tjänst
+Den semantiska tjänsten för informationsproducenter tillhandahåller ett automatiserat skapande av relaterade länkar.
 
-  * En anv?ndarv?nlig och enkel s?kning med semantiska relationer.
+Förslagen på länkarna är integrerat i den redaktionella miljön enligt principen "klicka och spara". Detta underlättar informationsproducenternas arbete med länkhantering, interna såsom externa, och kvalitetskontroll av länkar. Tjänsten innefattar en kontrollpanel där man listar betrodda källor. I dagsläget är det integrerat som ett fristående EpiServer plugin.
 
-  * Informationsproducenterna slipper s?ka efter relaterad information, granska materialet och l?gga till denna
+En standardiserad hierarkisk struktur (taxonomi) används för att dels addera beskrivande data (metadata) och att relatera sidorna emellan.
 
-  * L?nkarnas status uppdateras automatiskt
 
-  * Medborgare kan hitta mer relevant information kring ett ?mne
+##Fördelar
 
-  * Aggregering av intern och extern information i en global databas; l?ttillg?ngligt f?r externt bruk.
+  * En användarvänlig och enkel sökning med semantiska relationer.
 
-  * M?jlighet att l?gga till semantisk metadata p? sidor f?r semantisk crawling.
+  * Informationsproducenterna slipper söka efter relaterad information, granska materialet och lägga till denna
 
-Framtida m?jliga ut?kningar av tj?nsten ?r bl a vy skapande, enligt "faceted browsing" paradigm.
+  * Länkarnas status uppdateras automatiskt
+
+  * Medborgare kan hitta mer relevant information kring ett ämne
+
+  * Aggregering av intern och extern information i en global databas; lättillgängligt för externt bruk.
+
+  * Möjlighet att lägga till semantisk metadata på sidor för semantisk crawling.
+
+Framtida möjliga utökningar av tjänsten är bl a vy skapande, enligt "faceted browsing" paradigm.

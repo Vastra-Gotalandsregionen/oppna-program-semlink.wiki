@@ -2,11 +2,11 @@
 
 
 
-# Krav p? server 
+# Krav på server 
 
   * Windows 2008 server
 
-# Krav p? installerade programvaror 
+# Krav på installerade programvaror 
 
   * *Java SE 6* - http://java.sun.com/javase/6/
   * *Tomcat 6.0* - http://tomcat.apache.org/
